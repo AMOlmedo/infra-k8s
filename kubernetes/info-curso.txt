@@ -1,0 +1,19 @@
+ 
+
+#INFORMACION COMPLETA DEL CURSO DE K8S PABPEREZA 
+
+https://pabpereza.dev/docs/cursos/kubernetes/Instalacion
+
+CLASE REMOTA BUNKER4:
+
+sudo snap install kubectl --classic  //instalacion. snap es un wrapper?
+mkdir .kube  &&  cd .kube/
+vim config   //se crea el archivo contig
+
+sudo vim /etc/hosts  //se agrega la linea 127.0.0.1	kubernetes 
+kubectl
+kubectl get nodes
+kubectl get services
+kubectl get all -n test-environment
+
+k9s ??
